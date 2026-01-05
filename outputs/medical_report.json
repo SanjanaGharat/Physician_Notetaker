@@ -1,0 +1,15 @@
+{
+    "Symptoms": [
+        "Body ache",
+        "Headache",
+        "Fatigue / Weakness"
+    ],
+    "Diagnosis": [
+        "Diabetes"
+    ],
+    "Treatment": [
+        "Insulin",
+        "Metformin"
+    ],
+    "Prognosis": "Worsening"
+}

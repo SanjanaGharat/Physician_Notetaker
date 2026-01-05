@@ -1,0 +1,27 @@
+{
+    "Subjective": {
+        "Chief_Complaint": "Body ache, Headache, Fatigue / Weakness",
+        "History_of_Present_Illness": "Chronic presentation; symptoms reported for an extended duration.",
+        "Associated_Symptoms": [
+            "Body ache",
+            "Headache",
+            "Fatigue / Weakness"
+        ],
+        "Relevant_Medical_History": "Diabetes"
+    },
+    "Objective": {
+        "General_Observations": "No physical examination data provided in the transcript.",
+        "Functional_Assessment": "Functional status inferred from patient statements."
+    },
+    "Assessment": {
+        "Possible_Conditions": [
+            "Diabetes"
+        ],
+        "Severity": "Requires clinical correlation"
+    },
+    "Plan": {
+        "Treatment_Recommendations": "Insulin, Metformin",
+        "Follow_Up": "Follow-up advised with an appropriate medical specialist.",
+        "Lifestyle": "Lifestyle modifications may support symptom management."
+    }
+}

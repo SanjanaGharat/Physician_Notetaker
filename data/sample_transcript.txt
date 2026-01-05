@@ -1,0 +1,110 @@
+==================== SAMPLE TRANSCRIPT 1 ====================
+
+Doctor: What brings you in today?
+Patient: I have been feeling tired for the last two weeks. Even after resting properly, I feel weak.
+Doctor: Any other symptoms?
+Patient: Sometimes I feel dizzy when I stand up suddenly.
+END
+
+
+==================== SAMPLE TRANSCRIPT 2 ====================
+
+Doctor: Can you describe your symptoms?
+Patient: I have pain in my knees and shoulders, especially in the morning.
+Doctor: Are you on any medication?
+Patient: Yes, I take medicine for blood pressure and calcium supplements.
+Doctor: Has this affected your daily activities?
+Patient: Yes, I avoid stairs and walk slower now.
+END
+
+
+==================== SAMPLE TRANSCRIPT 3 ====================
+
+Doctor: How are you feeling lately?
+Patient: I have been feeling anxious and tired for several months. I don’t sleep well and wake up exhausted.
+Doctor: Do you experience physical discomfort?
+Patient: Yes, I get headaches and body pain occasionally.
+Doctor: Are you taking any treatment?
+Patient: No, not at the moment.
+END
+
+
+==================== SAMPLE TRANSCRIPT 4 ====================
+
+Doctor: What symptoms are you experiencing?
+Patient: I have had fever, headache, and body pain for three days.
+Doctor: Are you taking any medication?
+Patient: I am taking paracetamol, but it only helps a little.
+Doctor: Have you noticed any improvement?
+Patient: Not much. I still feel weak.
+END
+
+
+==================== SAMPLE TRANSCRIPT 5 ====================
+
+Doctor: Tell me about your breathing issues.
+Patient: I have asthma, and recently my breathing has become worse. I wheeze at night and feel tightness in my chest.
+Doctor: Are you using your inhaler regularly?
+Patient: Yes, but it doesn’t feel as effective as before.
+Doctor: Does this affect your daily routine?
+Patient: Yes, I get tired even after short walks.
+END
+
+
+==================== SAMPLE TRANSCRIPT 6 ====================
+
+Doctor: What health concerns do you have?
+Patient: I have had diabetes for six years. Recently my blood sugar levels have been fluctuating a lot.
+Doctor: Have you noticed any symptoms?
+Patient: I feel tired easily, get headaches, and sometimes have blurred vision.
+Doctor: Are you on medication?
+Patient: Yes, metformin twice a day and insulin at night, but I missed a few doses due to work pressure.
+Doctor: How does this make you feel?
+Patient: I feel anxious and scared about complications.
+END
+
+
+==================== SAMPLE TRANSCRIPT 7 ====================
+
+Doctor: Can you explain what you are going through emotionally?
+Patient: For months now, I feel sad and mentally exhausted. I cry randomly and feel worthless at times.
+Doctor: Are you sleeping well?
+Patient: No, my sleep is disturbed and I wake up feeling tired.
+Doctor: Have you spoken to anyone about this?
+Patient: No, I am afraid of being judged.
+END
+
+
+==================== SAMPLE TRANSCRIPT 8 ====================
+
+Doctor: What problems are you facing physically?
+Patient: I have lower back pain that started a few months ago. It is worse in the mornings and after sitting for long hours.
+Doctor: Does it affect movement?
+Patient: Yes, bending and walking for long periods is painful.
+Doctor: Are you taking any treatment?
+Patient: No, I have not consulted anyone yet.
+END
+
+
+==================== SAMPLE TRANSCRIPT 9 ====================
+
+Doctor: What is troubling you currently?
+Patient: I feel chest discomfort and shortness of breath after walking.
+Doctor: Do you have any existing conditions?
+Patient: I have high blood pressure and take medication daily.
+Doctor: Have these symptoms worsened?
+Patient: Slightly, over the last few weeks.
+END
+
+
+==================== SAMPLE TRANSCRIPT 10 ====================
+
+Doctor: Please explain your condition from the beginning.
+Patient: I am 68 years old and for the past year I have had joint pain, fatigue, and balance issues.
+Doctor: Are you on any medication?
+Patient: Yes, for blood pressure and cholesterol.
+Doctor: How has this affected your lifestyle?
+Patient: I avoid going out alone, walk slowly, and feel scared of falling.
+Doctor: How do you feel emotionally?
+Patient: I feel worried and less confident than before.
+END
